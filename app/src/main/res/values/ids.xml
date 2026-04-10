@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="book_readed" type="id" />
+    <item name="book_date" type="id" />
+    <item name="fragment_container" type="id" />
+</resources>
